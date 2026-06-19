@@ -1,0 +1,94 @@
+/* ==========================================
+   1. CONFIGURAÇÕES GERAIS E CORES
+   ========================================== */
+   body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #96dbdd; /* Bege bem clarinho de fundo */
+    color: #ffffff;            /* Marrom escuro para os textos */
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* ==========================================
+   2. CABEÇALHO (HEADER) E TÍTULOS
+   ========================================== */
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    border-bottom: 2px solid #ffffff; /* Linha divisória sutil */
+    padding-bottom: 20px;
+}
+
+#titulo-principal {
+    font-size: 3rem;
+    color: #000000; /* Marrom café forte */
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+/* ==========================================
+   3. GALERIA DE FOTOS (MODERNA COM FLEXBOX)
+   ========================================== */
+.galeria-fotos {
+    display: flex;
+    justify-content: center;
+    gap: 15px;          /* Espaçamento igual entre as fotos */
+    flex-wrap: wrap;    /* Se a tela for pequena, as fotos quebram de linha sozinhas */
+}
+
+.galeria-fotos img {
+    border: 4px solid #ffffff; 
+    border-radius: 8px;        
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+    transition: transform 0.3s ease; 
+    object-fit: cover;         
+
+}
+.galeria-fotos img:hover {
+    transform: scale(1.05);
+}
+
+main {
+    max-width: 800px;  
+    margin: 0 auto;    
+}
+
+.cardapio-secao {
+    background-color: #ffffff; 
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.cardapio-secao h2 {
+    color: #6adcff;   
+    border-bottom: 2px solid #ffffff;
+    padding-bottom: 5px;
+    margin-top: 0;
+}
+
+
+.item-menu {
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+}
+
+.item-menu:last-of-type {
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.item-menu h3 {
+    color: #000000;
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+.item-menu p {
+    color: #000000;
+    font-size: 1rem;
+    margin: 0;
+}
